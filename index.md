@@ -18,6 +18,6 @@ Essa Vault será voltada para meus estudos em medicina com foco em **Residência
 > 3. Você aprendeu algo novo? Foi muito ou pouco?
 > 4. Mude o tempo a depender de como se sentir.
 
-
-- Estudar Polineuropatia Monoclonais
-	- POEMS
+## Cenário de Urgência
+- [[Basic Life Support]]
+- [[ACLS]]
