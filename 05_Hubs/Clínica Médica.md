@@ -17,3 +17,4 @@ Nota hub destinada às principais áreas dentro da clínica médica.
 - [[Neurologia]]
 - [[Dermatologia]]
 - [[Psiquiatria]]
+- [[Endocrinologia]]
