@@ -41,9 +41,9 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 1) Alérgica (>80%)
 2) Não Alérgenos: Responde mal a corticoidesinalatórios
 3) Obstrução persistente
-4) Obesiade
+4) Obesidade
 5) Asma com predominância de tosse
-6) Asma "tardia"
+6) Asma "tardia": Responde mal a corticoide
 
 > GINA Sobre Alérgenos: Única medida é reduzir umidade e mofo
 
@@ -61,7 +61,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 - Sibilância
 - Dispneia
 - Desconforto Torácico
-- Rinite
+- Rinite alérgica e atopia
 
 - Variáveis
 - Intermitentes
@@ -80,9 +80,9 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 		- Pico de Fluxo Expiratório (PFE)
 			- Medir 2x/dia por 2 sem
 				- Variabilidade > 10% (>13% crianças)
-			- OU Melhora Cínica e do PFE: Aumento >=20%(>=15% crianças)
+			- OU Melhora Clínica e do PFE: Aumento >=20%(>=15% crianças)
 				- Pós 4 semanas de tratamento
-			- OU Melhora PFE >=20% pós-broncodilatador
+				- OU após broncodilatador
 
 ### Tratamento
 
@@ -90,7 +90,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 - Objetivo: Controlar sintomas
 	- Diminui riscos no longo prazo
 - Estimular
-	- Adesão ao tratamento
+	- Adesão ao tratamento + rever forma de utilização das medicações
 	- Cessar Tabagismo/e-Cig +
 	- Vacina Influenza +
 	- Atividade Física +
@@ -108,7 +108,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 		- 3: Sintomas >= 5x/sem Ou Despertar pela Asma >=1x/sem OU VEF1 diminuído
 			- MART +
 			- CI: Baixa dose de manutenção de formoterol
-		- 4: Sintomas diários OU Despertar e VEF1 diminuído OU Exacervaçã recente
+		- 4: Sintomas diários OU Despertar e VEF1 diminuído OU Exarcebação recente
 			- MART +
 			- CI: Média-dose manutenção do formoterol
 		- 5: 
