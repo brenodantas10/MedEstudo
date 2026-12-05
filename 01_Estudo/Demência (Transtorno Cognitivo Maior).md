@@ -8,20 +8,23 @@ publish: true
 status:
   - estudando
 ---
-Perda de função cognitiva com prejuízo funcional (DSM-5)
+## Definição
+**Transtorno Cognitivo**: Perda de função cognitiva
+- **Maior**: Com prejuízo funcional (DSM-5).
+- **Menor**: Sem prejuízo funcional
+#### Funções Cognitivas
 - Atenção Complexa
 - Função executiva -> Conta de matemática
-- Aprendizagem e Memória
+	- Usar o telefone
+- Aprendizagem e Memória -> Reter ou lembrar informações
 - Linguagem -> Significado ou nomenclatura das coisas
 - Perceptomotor -> Perceber e agir acerca daquilo
-- Cognição Social
+- Cognição Social -> Desinibida
 
-
-- Se tiver perda cognitica sem prejuízo de função -> Transtorno cognitivo leve.
-
-## Avaliação da Cognição
+## Avaliações e Escalas
 - Mini Exame do Estado Mental (MEEM) - max 30 pontos
 	- Anormal: <= 23 pontos (depende da escolaridade do paciente)
+- ABVD e AIVD
 
 ## Causas
 - Reversíveis
@@ -32,7 +35,13 @@ Perda de função cognitiva com prejuízo funcional (DSM-5)
 	- Alzheimer, vascular, Lewy, frontotemporal
 
 ## Investigação
-- Imagem, B12, TSH, Hemograma, Eletrólitos, Glicemia, Função renal e hepática
+- Exames Mínimos
+	- Imagem
+	- B12, TSH, Hemograma, Eletrólitos, Glicemia, Função renal e hepática
 
 ## Doenças Relacionadas
 - [[Doença de Alzheimer]]
+- [[Demência Vascular]]
+- [[Hidrocefalia Normobárica]]
+- [[Corpúsculos de Lewy]]
+- [[Demência Frontotemporal]]
