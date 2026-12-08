@@ -30,7 +30,7 @@ status:
 	- Restritivo: Pulmão duro
 		- $\downarrow$ VEF1
 		- $\downarrow$ CVF
-		- VEF1/CVF: Variável
+		- VEF1/CVF: Variável -> Geralmente normal ou aumentado
 
 # Asma
 Doença heterogênea, caracterizada, geralmente, por inflammação crônica das VAS
@@ -71,7 +71,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 ### Diagnóstico
 - Obstrução reversivel
 	- Espirometria pós-broncodilatador melhor que Espirometria Inicial
-		- VEF1: Melhora >=12% + aumento >= 200ml (Crianças)
+		- VEF1: Melhora >=12% + aumento >= 200ml (Adulto)
 		- VEF1: Melhora >=12% (Crianças)
 	- Se Espirometria Normal
 		- Teste Provocativo (Metacolina)
@@ -100,7 +100,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 	- Corticoide Inalatório (CI) +
 		- Budesonida
 	- Formoterol (LABA)
-		- Beta2-agonista de longa ocm inćio rápido de ação
+		- Beta2-agonista de longa com início rápido de ação
 	- Se estiver usando os dois -> Aumenta CI
 	- **PASSOS**
 		- 1-2: Sintomas < 3-5 dias / sem
@@ -108,7 +108,7 @@ Definida pela presença de sintoas como sibilância, falta de ar, aperto no peit
 		- 3: Sintomas >= 5x/sem Ou Despertar pela Asma >=1x/sem OU VEF1 diminuído
 			- MART +
 			- CI: Baixa dose de manutenção de formoterol
-		- 4: Sintomas diários OU Despertar e VEF1 diminuído OU Exarcebação recente
+		- 4: Sintomas diários OU Despertar e VEF1 diminuído OU Exacerbação recente
 			- MART +
 			- CI: Média-dose manutenção do formoterol
 		- 5: 

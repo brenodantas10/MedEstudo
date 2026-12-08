@@ -16,8 +16,8 @@
 - [ ] Doenças das Gônadas
 
 ### Pneumologia
-- [ ] Asma
-- [ ] DPOC
+- [x] Asma
+- [x] DPOC
 - [ ] Pneumonias
 - [ ] Doenças Intersticiais
 - [ ] CA de Pulmão
