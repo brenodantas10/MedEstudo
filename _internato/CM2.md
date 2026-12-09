@@ -35,8 +35,8 @@
 ### Hematologia
 - [x] Anemia Ferropriva
 - [x] Anemia Megaloblastica
-- [ ] Anemia Falciforme
-- [ ] Talassemias
+- [x] Anemia Falciforme
+- [x] Talassemias
 - [ ] Leucemias
 - [ ] Linfomas
 - [ ] Mieloma
