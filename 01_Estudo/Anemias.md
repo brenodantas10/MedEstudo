@@ -55,7 +55,7 @@ status:
 
 ## Fisiologia
 - Produção -> Seu marcador é a **reticulocitose**
-	- Sem reticulocitose (Sem conseguir produzir) -> Não proliderativa
+	- Sem reticulocitose (Sem conseguir produzir) -> Não proliferativa
 		- Anemias Carenciais
 		- Anemias de doença crônica
 		- IRC

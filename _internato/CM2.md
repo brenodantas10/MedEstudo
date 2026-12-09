@@ -18,8 +18,8 @@
 ### Pneumologia
 - [x] Asma
 - [x] DPOC
-- [ ] Pneumonias
-- [ ] Doenças Intersticiais
+- [x] Pneumonias
+- [x] Doenças Intersticiais
 - [ ] CA de Pulmão
 
 ### Dermatologia
@@ -33,8 +33,8 @@
 - [ ] Espondilite Anquilosante
 
 ### Hematologia
-- [ ] Anemia Ferropriva
-- [ ] Anemia Megaloblastica
+- [x] Anemia Ferropriva
+- [x] Anemia Megaloblastica
 - [ ] Anemia Falciforme
 - [ ] Talassemias
 - [ ] Leucemias

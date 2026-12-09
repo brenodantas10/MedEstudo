@@ -28,14 +28,14 @@ Sobra muita cadeia alfa, é tóxica e causa hemolise
 - Formas
 	- Betatalassemia Major (Beta0Beta0 ou Beta0Beta+) - Cooley
 		- Anemia hemolítica grave depois de 6 meses de idade
-		- Hepatoesplenomegalia/ Baixxa estatura
+		- Hepatoesplenomegalia/ Baixa estatura
 		- Expansão de MO (Deformidades ósseas)
-		- TTo: Ac Fólico q Quelante Fr / Esplenectomia  / Tx MO
+		- TTo: Ac Fólico e Quelante Fe / Esplenectomia  / Tx MO
 	- Betatalassemia intermedia (beta+Beta+)
 		- Clínica branda
 		- Tto: Ac Fólico e Quelante de Fe
 	- Betatalassemia Minor (Beta+Beta,Beta0Beta)
-		- Somente neia micro/hipo
+		- Somente anemia micro/hipo
 		- Tto: Acompanhar
 ## Diagnóstico
 - Teste genético
@@ -43,7 +43,7 @@ Sobra muita cadeia alfa, é tóxica e causa hemolise
 	- Baixa HbA
 	- Alta HbA2
 	- Alta HbF
-# AlfaTlassemia
+# AlfaTalassemia
 Deleção de um ou mais genes alfa (normal são 4)
 
 Hemácia pequena e com sobra de cadeias beta e gamma (tóxicas)
@@ -58,7 +58,7 @@ Hemácia pequena e com sobra de cadeias beta e gamma (tóxicas)
 	- Nada
 - Alfatalassemia Minor (a a - -)
 	- Só microcitose e hipocromia
-	- Elletroforese de Hb normal
+	- Eletroforese de Hb normal
 - Alfatalassemia intermedia (a - - -)
 	- Anemia da hemoglobina H
 	- Anemia Hemolítica moderada/grave
